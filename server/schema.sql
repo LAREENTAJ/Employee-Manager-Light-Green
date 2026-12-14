@@ -1,3 +1,7 @@
+CREATE DATABASE IF NOT EXISTS employee_manager;
+
+USE employee_manager;
+
 CREATE TABLE IF NOT EXISTS users (
   id            INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   username      VARCHAR(50)  NOT NULL UNIQUE,
